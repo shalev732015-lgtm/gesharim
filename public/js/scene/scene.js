@@ -177,7 +177,7 @@ export function createScene(host, { world = 'islands', skills = [], labels = tru
     const fallen = state.skills.map((s, i) => [state.status[s.id], i]).filter(([s]) => s === 'missing');
     el('.debris').innerHTML = fallen.map(([, i]) => {
       const x = g.x((i + 0.5) / g.count);
-      const w = Math.min(70, (g.right - g.left) / g.count * 0.5);
+      const w = Math.max(0, Math.min(70, (g.right - g.left) / g.count * 0.5)); // 0 כשהסצנה עוד מוסתרת
       return `<g class="drift" style="--i:${i}"><g transform="translate(${n(x)} ${n(g.waterY + 1)}) rotate(${i % 2 ? 7 : -9})"><rect x="${n(-w / 2)}" y="-5" width="${n(w)}" height="8" rx="2" fill="#e09a1a"/><rect x="${n(-w / 2)}" y="1" width="${n(w)}" height="4" rx="2" fill="#a86200"/></g></g>`;
     }).join('');
     el('.hero').dataset.mood = state.mood;
