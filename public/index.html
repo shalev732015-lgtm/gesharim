@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>גשרים: מוצאים את הקרש שחסר במתמטיקה</title>
+  <meta name="description" content="גשרים מוצא איזו מיומנות קודמת חסרה לתלמיד במתמטיקה, בונה אותה מחדש ומחזיר אותו לנושא שבו נתקע. בעברית, חינם, בלי הרשמה.">
+  <meta name="theme-color" content="#6fb1dc">
+  <meta property="og:title" content="גשרים: מוצאים את הקרש שחסר במתמטיקה">
+  <meta property="og:description" content="בדיקה קצרה שמוצאת איזו מיומנות קודמת חסרה, בונה אותה מחדש ומחזירה לנושא המקורי.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:image" content="https://gesharim.vercel.app/og.png">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preload" href="/fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/scene.css">
+  <link rel="stylesheet" href="/css/landing.css">
+  <script type="module" src="/js/landing.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">דילוג לתוכן</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="/"><img src="/icon.svg" alt="" width="38" height="38">גשרים</a>
+      <nav aria-label="ראשי">
+        <a class="wide" href="#problem">הבעיה</a>
+        <a class="wide" href="#try">הדגמה</a>
+        <a class="wide" href="#compare">השוואה</a>
+        <a href="/teacher">למורים</a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="החלפה בין מצב בהיר למצב כהה"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="story" aria-label="איך גשרים עובד">
+      <div class="sticky">
+        <div class="stage" id="stage"></div>
+        <div class="wrap chapters">
+          <article class="chapter first" data-on>
+            <h1>נתקעתם באחוזים? אולי חסר קרש בשברים.</h1>
+            <p>גשרים מוצא איזו מיומנות קודמת חסרה לכם במתמטיקה, בונה אותה מחדש, ומחזיר אתכם לנושא שבו נתקעתם.</p>
+            <div class="row">
+              <a class="btn plank big" href="/app">לבדוק את הגשר שלי</a>
+              <span class="under">חינם, בלי הרשמה</span>
+            </div>
+          </article>
+          <article class="chapter"><h2>כל נושא נשען על מה שלמדתם לפניו</h2><p>כדי לחשב מחיר אחרי הנחה צריך אחוזים. כדי להבין אחוזים צריך שברים. ומתחת לשברים נמצא לוח הכפל. כל מיומנות היא קרש.</p></article>
+          <article class="chapter"><h2>קרש אחד חסר, וכל ההמשך מתנדנד</h2><p>הכיתה ממשיכה הלאה גם כשמשהו לא הובן. חודשים אחר כך זה נראה כמו קושי באחוזים, אבל הבעיה נמצאת כמה צעדים אחורה.</p></article>
+          <article class="chapter"><h2>יורדים אחורה עד הקרש שחסר</h2><p>מתחילים מהנושא שבו נתקעתם, וכל תשובה קובעת את השאלה הבאה. טעות אחת לא מספיקה: תמיד שואלים שאלת אימות.</p></article>
+          <article class="chapter"><h2>בונים רק אותו</h2><p>הסבר קצר, המחשה, רמזים מדורגים ותרגול שמתאים את הרמה. אחרי שלוש תשובות נכונות ברצף, הקרש במקום.</p></article>
+          <article class="chapter"><h2>וחוזרים לשאלה המקורית</h2><p>הפעם עם גשר שלם. כעבור יומיים, שבוע ושלושה שבועות גשרים יבדוק שהקרש עדיין מחזיק.</p><a class="btn plank" href="/app">נסו עכשיו</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="problem" id="problem">
+      <div class="wrap split">
+        <div>
+          <h2>כמעט חצי מבני ה־15 בישראל מתחת לרמה הבסיסית במתמטיקה</h2>
+          <p>במבחן PISA 2025, <bdi>46%</bdi> מהתלמידים בישראל לא הגיעו לרמה 2, הרמה שה־OECD מגדיר כבסיס. עשר שנים קודם הם היו <bdi>32%</bdi>. בממוצע ה־OECD השיעור ב־2025 היה <bdi>35%</bdi>.</p>
+          <p>זה מתחיל מוקדם יותר: ב־TIMSS 2023 ירד הממוצע של כיתות ח׳ ב־32 נקודות לעומת 2019.</p>
+        </div>
+        <figure class="chart">
+          <svg viewBox="0 0 520 330" role="img" aria-labelledby="c1t">
+            <title id="c1t">שיעור בני ה־15 מתחת לרמה 2 במתמטיקה: ישראל 32 אחוז ב־2015 ו־46 אחוז ב־2025. ממוצע ה־OECD ב־2025: 35 אחוז.</title>
+            <g class="grid"><path d="M60 280H500"/><path d="M60 184H500"/><path d="M60 88H500"/></g>
+            <g class="tick"><text x="30" y="285">0%</text><text x="30" y="189">20%</text><text x="30" y="93">40%</text></g>
+            <path class="area" d="M140 126 420 59V280H140Z"/>
+            <path class="trend" d="M140 126 420 59"/>
+            <circle class="p isr" cx="140" cy="126" r="8"/><circle class="p isr" cx="420" cy="59" r="8"/><circle class="p oecd" cx="420" cy="112" r="7"/>
+            <text class="v" x="140" y="106">32%</text><text class="v" x="420" y="39">46%</text><text class="v small" x="420" y="143">35%</text>
+            <text class="n" x="272" y="76">ישראל</text><text class="n small" x="420" y="165">ממוצע OECD</text>
+            <text class="y" x="140" y="312">2015</text><text class="y" x="420" y="312">2025</text>
+          </svg>
+          <figcaption>בני 15 מתחת לרמה 2 במתמטיקה. מקורות: <a href="https://meyda.education.gov.il/files/Rama/PISA-2025-report.pdf">ראמ״ה, PISA 2025</a>, <a href="https://nces.ed.gov/programs/digest/d16/tables/dt16_602.60.asp">NCES, PISA 2015</a>, <a href="https://meyda.education.gov.il/files/Rama/TIMSS-report-23.pdf">ראמ״ה, TIMSS 2023</a>.</figcaption>
+        </figure>
+      </div>
+      <div class="wrap causes">
+        <h2>למה קשה לתקן את זה בכיתה רגילה</h2>
+        <dl>
+          <div><dt>הפער ישן יותר מהקושי</dt><dd>מחקר על נתונים מארצות הברית ובריטניה מצא שידע בשברים ובחילוק בגיל 10 מנבא הצלחה באלגברה ובמתמטיקה חמש עד שש שנים אחר כך. <a href="https://news.uchicago.edu/story/early-grasp-fractions-long-division-predicts-high-school-math-achievement">אוניברסיטת שיקגו</a></dd></div>
+          <div><dt>מורה אחד, שלושים תלמידים</dt><dd>בכיתה ממוצעת בחטיבת ביניים בישראל יש <bdi>30.1</bdi> תלמידים, לעומת <bdi>23</bdi> בממוצע ה־OECD. קשה לבדוק אצל כל אחד איזה קרש חסר. <a href="https://meyda.education.gov.il/files/MinhalCalcala/EAG2025_tazkir.pdf">משרד החינוך על Education at a Glance 2025</a></dd></div>
+          <div><dt>ציון לא אומר מה חסר</dt><dd>מבחן מראה שתלמיד נכשל באחוזים. הוא לא מראה אם הבלבול הוא באחוזים, בשברים או בטעות חישוב, ולכן קשה לדעת מה ללמד מחר.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="try" id="try">
+      <div class="wrap">
+        <h2>טעות אחת מספרת הרבה. נסו.</h2>
+        <p class="lead">בחרו תשובה, גם שגויה. זה אותו מנוע שרץ באפליקציה, והוא מסביר מה הוא רואה.</p>
+        <div class="lab" id="lab">
+          <div class="ask">
+            <p class="q">חולצה עולה <bdi>120</bdi> שקלים. יש עליה הנחה של <bdi>25%</bdi>. כמה שקלים משלמים?</p>
+            <div class="answers" role="group" aria-label="תשובות"></div>
+            <a class="btn" href="/app#/percent">להמשיך לבדיקה המלאה</a>
+          </div>
+          <div class="read" aria-live="polite"><p class="muted">התשובה שתבחרו תופיע כאן, עם מה שהיא מגלה.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sides">
+      <div class="wrap split">
+        <div>
+          <h2>לתלמידים: פחות חומר, יותר התקדמות</h2>
+          <ul class="points">
+            <li><b>לא לומדים הכול מההתחלה.</b> מתקנים רק את מה שחסר וחוזרים לנושא.</li>
+            <li><b>„לא הבנתי” הוא כפתור.</b> אפשר לבקש רמז, הסבר פשוט יותר, דרך אחרת, דוגמה מהחיים או תרגיל דומה.</li>
+            <li><b>בלשי טעויות.</b> מקבלים פתרון שגוי ומגלים איפה הוא נשבר.</li>
+            <li><b>אין דירוג ואין ציון.</b> רואים את הגשר נבנה, ורק אתם קובעים מה לשתף.</li>
+          </ul>
+        </div>
+        <div class="talk" aria-label="דוגמה לעזרה בתוך תרגיל">
+          <p class="q">כמה הם <span class="math"><span class="frac" role="img" aria-label="3 חלקי 4"><span>3</span><span>4</span></span></span> של <bdi>28</bdi>?</p>
+          <p class="say me">תנו לי דוגמה מהחיים</p>
+          <p class="say">סוללה של <bdi>28</bdi> שעות מחולקת לארבעה פסים. שלושה פסים דולקים. כמה שעות נשארו?</p>
+          <p class="say me">רמז</p>
+          <p class="say">כמה שעות יש בפס אחד? מחלקים קודם במכנה.</p>
+          <p class="fine">העזרה מבוססת על כללים והסברים שנכתבו מראש. היא לא בינה מלאכותית.</p>
+        </div>
+      </div>
+      <div class="wrap split flip">
+        <div>
+          <h2>למורים: לדעת מה ללמד מחר</h2>
+          <ul class="points">
+            <li><b>מפת פערים של הכיתה.</b> רואים איזה קרש חסר, אצל מי, ואם זו טעות חישוב או חוסר הבנה.</li>
+            <li><b>פתיח של חמש דקות.</b> המערכת בונה פתיחה לשיעור מהטעות הנפוצה בכיתה.</li>
+            <li><b>קבוצות ודפי עבודה.</b> חלוקה לפי הפער המשותף, עם דף מותאם ופתרונות.</li>
+            <li><b>כניסה בלי דוא״ל.</b> התלמידים סורקים קוד ובוחרים כינוי. אין רשימות ואין סיסמאות.</li>
+          </ul>
+          <a class="btn" href="/teacher">לאזור המורים ולכיתה לדוגמה</a>
+        </div>
+        <div class="sheetish">
+          <table class="map">
+            <caption>דוגמה עם נתונים מומצאים</caption>
+            <thead><tr><td></td><th scope="col">כפל</th><th scope="col">שברים שווים</th><th scope="col">חלק מכמות</th><th scope="col">אחוז ממספר</th><th scope="col">הנחה</th></tr></thead>
+            <tbody data-map></tbody>
+          </table>
+          <p><b>חלק מכמות</b> חסר אצל 4 מתוך 6. כדאי לפתוח איתו את השיעור.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="worlds">
+      <div class="wrap">
+        <h2>תשעה גשרים, שישה עולמות</h2>
+        <p class="lead">סֶלַע, היעל עם התיק, הולך איתכם מגדה לגדה. בחרו נושא והתחילו.</p>
+        <ul class="world-list" id="worlds"></ul>
+      </div>
+    </section>
+
+    <section class="compare" id="compare">
+      <div class="wrap">
+        <h2>מה כבר קיים, ומה שונה כאן</h2>
+        <p class="lead">יש מוצרים מצוינים שמאבחנים ידע קודם, ואחרים שמזהים תפיסות שגויות. את השילוב של שניהם, על נושא אחד, בעברית ובלי הרשמה, לא מצאנו במוצרים שבדקנו.</p>
+        <div class="scroll" tabindex="0" role="region" aria-label="טבלת השוואה, אפשר לגלול לצדדים">
+          <table class="cmp">
+            <thead><tr><td></td><th scope="col">גשרים</th><th scope="col"><bdi>Khan Academy</bdi></th><th scope="col"><bdi>ALEKS</bdi></th><th scope="col"><bdi>IXL</bdi></th><th scope="col"><bdi>Eedi</bdi></th><th scope="col">גלים פרו</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">עברית</th><td>כן</td><td>בעיקר סרטונים</td><td>–</td><td>–</td><td>–</td><td>כן</td></tr>
+              <tr><th scope="row">איתור ידע קודם חסר</th><td>כן, בשרשרת של נושא אחד</td><td>כן, הכנה לשנה</td><td>כן, מודל חזק</td><td>כן</td><td>כן, לפני נושא¹</td><td>מיפוי ודוחות</td></tr>
+              <tr><th scope="row">זיהוי הבלבול שמאחורי התשובה</th><td>כן</td><td>–</td><td>–</td><td>–</td><td>כן, חזק</td><td>–</td></tr>
+              <tr><th scope="row">התחשבות בטעויות חישוב</th><td>כן, כלל אצבע</td><td>–</td><td>כן, סטטיסטית</td><td>–</td><td>–</td><td>–</td></tr>
+              <tr><th scope="row">קבוצות או דוחות למורה</th><td>כן</td><td>–</td><td>–</td><td>כן</td><td>כן¹</td><td>כן</td></tr>
+              <tr><th scope="row">מחיר לתלמיד</th><td>חינם</td><td>הקורסים חינם</td><td><bdi>$19.95</bdi> לחודש</td><td>מ־<bdi>$9.95</bdi> לחודש</td><td>הליבה חינם¹</td><td>לא פורסם</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fine">לפי מידע פומבי שנבדק ב־<bdi>23.12.2026</bdi>. הסימן „–” פירושו שלא מצאנו את זה בעמודים שבדקנו, ולא שזה לא קיים. ¹ לפי סקירה חיצונית. המקורות מפורטים <a href="https://github.com/shalev732015-lgtm/gesharim/blob/main/docs/research/competitors.md">במסמך המחקר</a>.</p>
+      </div>
+    </section>
+
+    <section class="engine" id="engine">
+      <div class="wrap split">
+        <div>
+          <h2>מה קורה מתחת לגשר</h2>
+          <p>המנוע מחזיק מפה של <span data-count="skills">33</span> מיומנויות, מכיתה ג׳ עד ח׳, ויודע על מה כל אחת נשענת. הוא מתחיל מהיעד ויורד רק לאן שהתשובות מובילות.</p>
+          <p>לפני שהוא קובע שקרש חסר, הוא דורש שתי ראיות נפרדות. טעות שנראית כמו חישוב, או ניחוש שהתלמיד סימן, מביאים שאלת אימות.</p>
+          <p>אין שרת AI ואין עלות לכל תלמיד. הכול רץ בדפדפן, ולכן זה מהיר, פרטי וזמין גם כשהאינטרנט נופל.</p>
+        </div>
+        <div class="sim">
+          <h3>40,000 תלמידים מדומים עברו את הבדיקה</h3>
+          <table>
+            <thead><tr><td></td><th scope="col">שאלות לפי הסדר</th><th scope="col">המנוע שלנו</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">מצא את הפער הנכון</th><td><bdi>87%</bdi></td><td><bdi>90%</bdi></td></tr>
+              <tr><th scope="row">שאלות בממוצע</th><td>7.5</td><td>5.6</td></tr>
+              <tr><th scope="row">סימן פער למי שאין לו</th><td><bdi>0.5%</bdi></td><td><bdi>0.8%</bdi></td></tr>
+              <tr><th scope="row">מצא פער קל, ששכחו והסתדרו בלעדיו</th><td><bdi>85%</bdi></td><td><bdi>64%</bdi></td></tr>
+            </tbody>
+          </table>
+          <p class="fine">זו סימולציה במחשב, לא תלמידים אמיתיים. המנוע קצר יותר, אבל מפספס יותר פערים קלים. <a href="https://github.com/shalev732015-lgtm/gesharim/blob/main/docs/simulation.md">ההנחות והתוצאות המלאות</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="evidence">
+      <div class="wrap">
+        <h2>על מה נשענו, ומה אנחנו עוד לא יודעים</h2>
+        <div class="two">
+          <ul class="points">
+            <li><b>משוב שמסביר, לא רק מסמן.</b> בסקירה של 435 מחקרים, משוב עשיר במידע השפיע בממוצע יותר ממשוב רגיל. <a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2019.03087/full">Wisniewski ועמיתים, 2020</a></li>
+            <li><b>דוגמה פתורה לפני תרגול.</b> מטא־אנליזה של 55 מחקרים במתמטיקה מצאה השפעה חיובית. <a href="https://oaks.kent.edu/hcri/meta-analysis-worked-examples-effect-mathematics-performance">Barbieri ועמיתים, 2023</a></li>
+            <li><b>לערבב ולחזור.</b> בניסוי עם 787 תלמידי כיתה ז׳, תרגול מעורבב הביא לציון ממוצע של <bdi>61%</bdi> לעומת <bdi>38%</bdi>. <a href="https://ies.ed.gov/use-work/awards/efficacy-study-interleaved-mathematics-practice">Rohrer ועמיתים, 2020</a></li>
+          </ul>
+          <div class="honest">
+            <h3>עוד אין לנו הוכחה שגשרים משפר ציונים</h3>
+            <p>המוצר נשען על עקרונות שנבדקו, אבל הוא עצמו עוד לא נבדק בכיתה. הצעד הבא הוא פיילוט קטן: כיתות מתרגלות ארבעה שבועות, ומודדים שלושה דברים.</p>
+            <ol>
+              <li>האם שאלה שנכשלה נפתרת אחרי התיקון, ושוב כעבור שלושה שבועות.</li>
+              <li>באיזה שיעור מהמקרים מורים מסכימים עם הפער שמצאנו.</li>
+              <li>כמה תלמידים חוזרים מרצונם לגשר שני.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="next">
+      <div class="wrap">
+        <h2>לאן הגשר ממשיך</h2>
+        <ol class="road">
+          <li><b>עכשיו</b><span>תשעה גשרים לכיתות ז׳ עד ט׳, אזור תלמיד ואזור מורה.</span></li>
+          <li><b>פיילוט</b><span>כיתות ראשונות, מדידה לפני ואחרי, ותיקון האבחון לפי תלמידים אמיתיים.</span></li>
+          <li><b>ערבית</b><span>אותו מנוע בשפה נוספת. ב־TIMSS 2023 הפער בין דוברי עברית לדוברי ערבית בכיתה ח׳ היה 90 נקודות.</span></li>
+          <li><b>מקצועות נוספים</b><span>פיזיקה, כימיה ואנגלית בנויות גם הן שלב על שלב.</span></li>
+        </ol>
+      </div>
+      <div class="finish" id="finish"><div class="finish-text"><h2>איזה קרש חסר לכם?</h2><a class="btn plank big" href="/app">לבדוק את הגשר שלי</a></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap bar foot">
+      <span class="brand"><img src="/icon.svg" alt="" width="32" height="32">גשרים</span>
+      <nav aria-label="תחתון"><a href="/app">לתלמידים</a><a href="/teacher">למורים</a><a href="/privacy">פרטיות ונגישות</a><a href="https://github.com/shalev732015-lgtm/gesharim">קוד פתוח</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* שפת העיצוב של גשרים. הצבעים באים מחומרי הגשר: קרש, פלדה, ים וסלע. */
+@font-face { font-family: Heebo; src: url(/fonts/heebo-hebrew.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+@font-face { font-family: Heebo; src: url(/fonts/heebo-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-200B, U+2011-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Heebo; src: url(/fonts/heebo-math.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+00B2-00B3, U+2070-209F, U+2190, U+2192, U+2200-2211, U+2213-2214, U+2216-22FF, U+25B3; }
+
+:root {
+  color-scheme: light;
+  --ink: #0b2b3c;
+  --ink-2: #3a5868;
+  --ink-3: #587180;
+  --bg: #eef6f8;
+  --surface: #ffffff;
+  --surface-2: #e1edf1;
+  --line: #c9dbe2;
+  --plank: #ffb629;
+  --plank-hi: #ffc95c;
+  --plank-edge: #c97a00;
+  --plank-soft: #fff0cc;
+  --on-plank: #2b1a00;
+  --steel: #ba2f1b;
+  --steel-soft: #fce5df;
+  --sea: #0b6577;
+  --sea-soft: #d3ecef;
+  --deep: #083a4a;
+  --on-deep: #eaf7f9;
+  --good: #12693f;
+  --good-soft: #d9f2e4;
+  --focus: #0b6577;
+  --shade: 11 43 60;
+
+  --font: Heebo, Assistant, "Arial Hebrew", Arial, sans-serif;
+  --math: Cambria, "STIX Two Text", "Times New Roman", serif;
+  --t-xs: .8125rem;
+  --t-sm: .9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: 1.3125rem;
+  --t-xl: clamp(1.5rem, 1.25rem + 1.1vw, 2rem);
+  --t-2xl: clamp(2rem, 1.5rem + 2.2vw, 3rem);
+  --t-3xl: clamp(2.5rem, 1.6rem + 4.3vw, 4.75rem);
+
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem; --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem; --s-8: 4.5rem; --s-9: 7rem;
+  --r-1: 6px; --r-2: 10px; --r-3: 16px;
+  --lift-1: 0 1px 2px rgb(var(--shade) / .08), 0 4px 14px rgb(var(--shade) / .07);
+  --lift-2: 0 2px 4px rgb(var(--shade) / .1), 0 18px 44px rgb(var(--shade) / .16);
+  --out: cubic-bezier(.2, .8, .2, 1);
+  --in-out: cubic-bezier(.65, 0, .35, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #eaf5f8;
+  --ink-2: #b4ccd6;
+  --ink-3: #90adb9;
+  --bg: #071a25;
+  --surface: #0e2937;
+  --surface-2: #173a4b;
+  --line: #28505f;
+  --plank-soft: #3b2e10;
+  --steel: #ff8a73;
+  --steel-soft: #42211b;
+  --sea: #6bd3e2;
+  --sea-soft: #10414e;
+  --deep: #04121b;
+  --good: #67dba6;
+  --good-soft: #113b2b;
+  --focus: #ffc95c;
+  --shade: 0 0 0;
+}

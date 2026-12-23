@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>אזור המורים | גשרים</title>
+  <meta name="description" content="תמונת מצב של הכיתה במתמטיקה: מה חסר, למי, ואיך פותחים את השיעור מחר.">
+  <meta name="robots" content="noindex">
+  <script src="/js/theme.js"></script>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/tokens.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/scene.css">
+  <link rel="stylesheet" href="/css/teacher.css">
+  <script type="module" src="/js/teacher/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-act="skip">דילוג לתוכן</a>
+  <header class="t-wrap bar no-print">
+    <a class="brand" href="/"><img src="/icon.svg" alt="" width="38" height="38">גשרים</a>
+    <nav aria-label="ראשי"><a href="/teacher#/" aria-current="page">למורים</a><a href="/app">לתלמידים</a></nav>
+    <button class="icon-btn" id="theme" type="button" hidden></button>
+  </header>
+  <aside id="sample" class="sample" aria-label="כיתה לדוגמה" hidden></aside>
+  <div id="shell" class="t-wrap shell">
+    <div id="side" class="side no-print" hidden></div>
+    <div class="content">
+      <div id="stale" class="stale no-print" role="status" hidden></div>
+      <main id="main" tabindex="-1">
+        <p id="load-error" class="empty" role="alert" hidden>הדף לא נטען. בדקו את החיבור ורעננו.</p>
+        <noscript><p class="empty">כדי להשתמש באזור המורים צריך להפעיל JavaScript בדפדפן.</p></noscript>
+      </main>
+    </div>
+  </div>
+  <p id="toast" class="toast no-print" role="status"></p>
+  <p id="alert" class="toast bad no-print" role="alert"></p>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

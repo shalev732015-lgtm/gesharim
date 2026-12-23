@@ -1,0 +1,7 @@
+/* דפי טקסט. */
+header { background: var(--surface); border-block-end: 1px solid var(--line); } .brand img { border-radius: 9px; }
+.doc { max-inline-size: 46rem; padding-block: var(--s-7) var(--s-9); }
+.doc h2 { margin-block: var(--s-7) var(--s-3); } .doc p + p, .doc p + table, .doc table + p, .doc ul + p { margin-block-start: var(--s-4); }
+.doc .big { font-size: 1.25rem; margin-block-start: var(--s-4); color: var(--ink-2); }
+.doc ul { list-style: disc; padding-inline-start: 1.25rem; display: grid; gap: var(--s-2); }
+.doc table { inline-size: 100%; border-collapse: collapse; } .doc th, .doc td { text-align: start; padding: .7rem .5rem; border-block-end: 1px solid var(--line); vertical-align: top; } .doc tbody th { font-weight: 500; } .doc thead th { border-block-end: 2px solid var(--ink); }

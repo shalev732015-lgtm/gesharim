@@ -1,2 +1,7 @@
 tests
+docs
 README.md
+dev-server.mjs
+shots
+.env*
+.git

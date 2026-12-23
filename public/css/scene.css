@@ -1,0 +1,96 @@
+/* הסצנה: הגשר, סלע, הים והשמיים. */
+.scene { position: relative; isolation: isolate; overflow: clip; --mx: 0px; }
+.scene-art { position: absolute; inset: 0; direction: ltr; }
+.scene-svg { inline-size: 100%; block-size: 100%; }
+.scene .lay { transform: translateX(calc(var(--mx) * var(--p))); transition: transform .5s var(--out); }
+.scene .sun { transition: none; }
+
+.steel { fill: #e14a31; } .steel-dark { fill: #b83420; }
+.tower.back .steel { fill: #a83a29; } .tower.back .steel-dark { fill: #8d2d1f; }
+.cable { fill: none; stroke: #e14a31; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+.hang { fill: none; stroke: #e14a31; stroke-width: 1.6; opacity: .8; }
+.cables.back .cable { stroke: #a83a29; stroke-width: 3.5; } .cables.back .hang { stroke: #a83a29; opacity: .6; }
+
+.ghost { fill: none; stroke: transparent; stroke-width: 2.5; stroke-dasharray: 8 7; stroke-linejoin: round; }
+.boards { transform-box: view-box; transform-origin: var(--cx) var(--cy); transition: opacity .3s ease; }
+.crack { fill: none; stroke: #6b3b00; stroke-width: 3.5; stroke-linejoin: round; opacity: 0; }
+.bolts { opacity: 0; fill: #0f7f8c; stroke: #eaf7f9; stroke-width: 1.5; }
+.slot-plank[data-s="unknown"] .boards { opacity: .42; }
+.slot-plank[data-s="unknown"] .ghost { stroke: rgb(255 255 255 / .75); stroke-dasharray: none; stroke-width: 1.5; }
+.slot-plank[data-s="missing"] .boards { opacity: 0; }
+.slot-plank[data-s="missing"] .ghost { stroke: #ffefe9; fill: rgb(199 53 32 / .28); }
+.slot-plank[data-s="cracked"] .crack, .slot-plank[data-s="fixed"] .bolts { opacity: 1; }
+.slot-plank[data-current] .ghost { stroke: #fff; stroke-width: 3.5; stroke-dasharray: none; animation: ask 1.5s ease-in-out infinite; }
+@keyframes ask { 50% { stroke-opacity: .25; } }
+
+.wave { animation: flow 9s linear infinite; }
+.w2 { animation-duration: 13s; animation-direction: reverse; } .w3 { animation-duration: 17s; }
+@keyframes flow { to { transform: translateX(var(--len)); } }
+.glints path { animation: glint 4s ease-in-out infinite; animation-delay: calc(var(--i) * -.7s); }
+@keyframes glint { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+.cloud { animation: float 26s ease-in-out infinite alternate; animation-delay: calc(var(--i) * -9s); }
+@keyframes float { from { transform: translateX(-26px); } to { transform: translateX(34px); } }
+.drift, .boat { animation: bob 3.4s ease-in-out infinite alternate; animation-delay: calc(var(--i, 0) * -.9s); }
+@keyframes bob { from { transform: translateY(-2px); } to { transform: translateY(5px); } }
+.hook { animation: bob 4s ease-in-out infinite alternate; }
+.rocket { animation: bob 3s ease-in-out infinite alternate; }
+.stars circle:nth-child(3n) { animation: twinkle 3s ease-in-out infinite; }
+@keyframes twinkle { 50% { opacity: .2; } }
+.flag { opacity: 0; transform-box: fill-box; transform-origin: top; }
+.scene[data-crossed] .flag { opacity: 1; animation: unfurl .5s var(--out) backwards, sway 2.2s ease-in-out infinite alternate; animation-delay: calc(var(--i) * 45ms), calc(var(--i) * -.3s); }
+@keyframes unfurl { from { opacity: 0; transform: scaleY(0); } }
+@keyframes sway { from { transform: skewX(-9deg); } to { transform: skewX(9deg); } }
+
+/* סלע */
+.hero g, .hero .lid, .hero .ear { transform-box: view-box; }
+.thigh { transform-origin: 61px 108px; } .shin { transform-origin: 61px 126px; }
+.arm-front { transform-origin: 67px 77px; } .arm-back { transform-origin: 57px 76px; }
+.torso { transform-origin: 62px 110px; } .head { transform-origin: 58px 62px; } .pack { transform-origin: 80px 70px; }
+.ear { transform-origin: 70px 39px; animation: ear 5.5s ease-in-out infinite; }
+.lid { opacity: 0; animation: blink 4.6s infinite; }
+.mouth-open, .mouth-sad { opacity: 0; }
+.torso { animation: breathe 3s ease-in-out infinite; }
+@keyframes breathe { 50% { transform: scaleY(1.018); } }
+@keyframes blink { 0%, 95%, 100% { opacity: 0; } 96.5%, 98.5% { opacity: 1; } }
+@keyframes ear { 0%, 88%, 100% { transform: none; } 92% { transform: rotate(-14deg); } 96% { transform: rotate(6deg); } }
+.hero-body { transform-origin: 60px 155px; }
+.hero[data-back] .hero-body { transform: scaleX(-1); }
+
+.hero[data-mood="walk"] .thigh-front { animation: thigh .64s ease-in-out infinite; }
+.hero[data-mood="walk"] .thigh-back { animation: thigh .64s ease-in-out infinite; animation-delay: -.32s; }
+.hero[data-mood="walk"] .shin-front { animation: shin .64s ease-in-out infinite; }
+.hero[data-mood="walk"] .shin-back { animation: shin .64s ease-in-out infinite; animation-delay: -.32s; }
+.hero[data-mood="walk"] .arm-front { animation: arm .64s ease-in-out infinite; animation-delay: -.32s; }
+.hero[data-mood="walk"] .arm-back { animation: arm .64s ease-in-out infinite; }
+.hero[data-mood="walk"] .torso { animation: step .32s ease-in-out infinite; }
+.hero[data-mood="walk"] .pack { animation: pack .32s ease-in-out infinite; }
+@keyframes thigh { 0%, 100% { transform: rotate(27deg); } 50% { transform: rotate(-25deg); } }
+@keyframes shin { 0%, 100% { transform: rotate(-4deg); } 25% { transform: rotate(-8deg); } 50% { transform: rotate(-16deg); } 75% { transform: rotate(-52deg); } }
+@keyframes arm { 0%, 100% { transform: rotate(24deg); } 50% { transform: rotate(-22deg); } }
+@keyframes step { 0%, 100% { transform: translateY(1.5px) rotate(-3deg); } 50% { transform: translateY(-2.5px) rotate(-3deg); } }
+@keyframes pack { 50% { transform: translateY(2.5px) rotate(3deg); } }
+
+.hero[data-mood="think"] .head { animation: think 3.6s ease-in-out infinite; }
+.hero[data-mood="think"] .arm-front { transform: rotate(68deg) translate(2px, -10px); }
+@keyframes think { 0%, 100% { transform: rotate(5deg); } 50% { transform: rotate(9deg) translateY(-1px); } }
+.hero[data-mood="sad"] .head { transform: rotate(-13deg) translate(-1px, 4px); }
+.hero[data-mood="sad"] .brow { transform-box: fill-box; transform-origin: center; transform: rotate(-22deg); }
+.hero[data-mood="sad"] .mouth { opacity: 0; } .hero[data-mood="sad"] .mouth-sad { opacity: 1; }
+.hero[data-mood="cheer"] .hero-body { animation: hop .62s cubic-bezier(.3, .1, .4, 1) infinite; }
+.hero[data-mood="cheer"] .arm-front { transform: rotate(150deg); } .hero[data-mood="cheer"] .arm-back { transform: rotate(128deg); }
+.hero[data-mood="cheer"] .mouth-open { opacity: 1; } .hero[data-mood="cheer"] .mouth { opacity: 0; }
+@keyframes hop { 0%, 100% { transform: scale(1.04, .96); } 45% { transform: translateY(-20px) scale(.98, 1.03); } }
+.portrait { inline-size: auto; block-size: 100%; overflow: visible; }
+
+/* שמות הקרשים */
+.scene-labels { position: absolute; inset-block-start: var(--deck); inset-inline: var(--bank); display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: start; }
+.scene-labels li { display: grid; justify-items: center; }
+.tag { max-inline-size: 100%; padding: .28rem .6rem; border: 0; border-radius: var(--r-1); background: var(--surface); color: var(--ink); font: 600 clamp(.75rem, .66rem + .35vw, .9375rem)/1.2 var(--font); text-align: center; box-shadow: 0 2px 8px rgb(4 18 27 / .18); }
+button.tag { position: relative; cursor: pointer; transition: transform .16s var(--out); }
+button.tag::after { content: ""; position: absolute; inset: -8px -2px; }
+button.tag:hover { transform: translateY(-2px); }
+.scene-labels li[data-s="unknown"] .tag { background: rgb(255 255 255 / .82); color: #17394a; }
+.scene-labels li[data-s="missing"] .tag { background: #c73520; color: #fff; }
+.scene-labels li[data-s="fixed"] .tag { background: #0b6577; color: #fff; }
+.scene-labels li[data-current] .tag { background: #0b2b3c; color: #fff; }
+@media (max-width: 560px) { .scene-labels { gap: 2px; inset-inline: calc(var(--bank) - 14px); } .tag { padding: .22rem .22rem; font-size: .75rem; line-height: 1.15; } }
