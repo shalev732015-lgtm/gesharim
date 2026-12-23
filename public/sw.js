@@ -26,7 +26,8 @@ self.addEventListener('fetch', (event) => {
       if (fresh.ok && FILES.includes(url.pathname)) cache.put(url.pathname, fresh.clone());
       return fresh;
     } catch (error) {
-      const saved = await cache.match(url.pathname);
+      // בלי רשת גם דף הבית נפתח על אזור התלמיד.
+      const saved = await cache.match(url.pathname === '/' ? '/app' : url.pathname);
       if (saved) return saved;
       throw error;
     }
